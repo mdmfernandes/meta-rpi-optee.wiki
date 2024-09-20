@@ -34,7 +34,7 @@ engine_id = pkcs11
 # OpenSSL 3.0
 dynamic_path = /usr/lib/engines-3/pkcs11.so
 MODULE_PATH  = /usr/lib/libckteec.so.0.1.0
-# PIN = 1234
+PIN = 12345
 
 [req]
 distinguished_name = req_distinguished_name
