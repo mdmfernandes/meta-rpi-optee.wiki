@@ -20,7 +20,7 @@ pkcs11-tool -l --pin 12345 --keypairgen --key-type EC:prime256v1 --label mykey
 # Create OpenSSL config file
 
 ```
-cat < EOF > optee_hsm.conf
+cat << EOF > optee_hsm.conf
 openssl_conf = openssl_def
 
 [openssl_def]
